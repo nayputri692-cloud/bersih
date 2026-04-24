@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebersihan Lingkungan Sekolah SMP</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { margin: 0; font-family: 'Quicksand', sans-serif; background: #f0fdf4; }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url('https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg');
+            background-size: cover;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            color: green;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* PENJELASAN */
+        .penjelasan {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* GALERI */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .gallery-item:hover { transform: scale(1.03); }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            max-height: 350px;
+            object-fit: contain;
+            display: block;
+            margin: auto;
+        }
+
+        .label {
+            text-align: center;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* LIGHTBOX */
+        .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .lightbox img {
+            max-width: 95%;
+            max-height: 95%;
+            border-radius: 10px;
+        }
+
+        .lightbox:target { display: flex; }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+        }
+
+        /* LOKASI */
+        .lokasi {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .map {
+            width: 100%;
+            height: 400px;
+            margin-top: 15px;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: green;
+            color: white;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Menjaga Kebersihan Lingkungan Sekolah</h1>
+</header>
+
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#lokasi">Lokasi</a>
+</nav>
+
+<div class="container">
+
+    <!-- PENJELASAN -->
+    <div class="penjelasan">
+        <h2>🌱 Pentingnya Kebersihan Sekolah</h2>
+        <p>
+            Kebersihan lingkungan sekolah sangat penting untuk menciptakan suasana belajar yang nyaman, sehat, dan menyenangkan.
+            Lingkungan yang bersih membantu siswa lebih fokus belajar serta mencegah penyakit.
+            Oleh karena itu, seluruh warga sekolah harus menjaga kebersihan mulai dari kelas, halaman, hingga fasilitas umum.
+        </p>
+    </div>
+
+    <!-- GALERI -->
+    <div id="galeri">
+        <h2>📸 Galeri Sekolah</h2>
+
+        <div class="gallery-grid">
+
+            <a href="#img1" class="gallery-item">
+                <img src="https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg">
+                <div class="label">Taman Sekolah</div>
+            </a>
+
+
+            <a href="#img4" class="gallery-item">
+                <img src="https://images.pexels.com/photos/207691/pexels-photo-207691.jpeg">
+                <div class="label">Koridor</div>
+            </a>
+
+            <a href="#img5" class="gallery-item">
+                <img src="https://images.pexels.com/photos/256466/pexels-photo-256466.jpeg">
+                <div class="label">Kelas Bersih</div>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- LOKASI -->
+    <div id="lokasi" class="lokasi">
+        <h2>📍 Lokasi Medan</h2>
+
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps?q=Medan,+Sumatera+Utara&output=embed"
+                width="100%" height="100%" style="border:0;">
+            </iframe>
+        </div>
+
+        <p style="margin-top:10px;">
+            Kota Medan, Sumatera Utara merupakan salah satu kota besar di Indonesia yang memiliki banyak sekolah 
+            dengan lingkungan bersih dan tertata. Program kebersihan sekolah di daerah ini menjadi contoh 
+            dalam menciptakan lingkungan belajar yang sehat dan nyaman.
+        </p>
+    </div>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div id="img1" class="lightbox"><a href="#" class="close">✖</a><img src="https://images.pexels.com/photos/1103970/pexels-photo-1103970.jpeg"></div>
+<div id="img2" class="lightbox"><a href="#" class="close">✖</a><img src="https://images.pexels.com/photos/8922244/pexels-photo-8922244.jpeg"></div>
+<div id="img3" class="lightbox"><a href="#" class="close">✖</a><img src="https://images.pexels.com/photos/159711/library-la-trobe-study-students-159711.jpeg"></div>
+<div id="img4" class="lightbox"><a href="#" class="close">✖</a><img src="https://images.pexels.com/photos/207691/pexels-photo-207691.jpeg"></div>
+<div id="img5" class="lightbox"><a href="#" class="close">✖</a><img src="https://images.pexels.com/photos/256466/pexels-photo-256466.jpeg"></div>
+
+<footer>
+    <p>Website Sekolah Bersih</p>
+</footer>
+
+</body>
+</html>
